@@ -1,0 +1,9 @@
+Othello (Reversi) is a board game with 64 discs which are colored black on one side and white on the other. The game is played on a board laid out in an eight by eight grid. One player will use black and the other will use white side of the discs. The player with the majority of their color disc on the board at the end of the game wins. Play begins with two white discs and two black discs in the center of the board. The discs are configured such that the black discs form a North-East to South-West direction and the white form a North-West to South-East direction. See Figure 1. 
+
+
+Figure 1: Othello Game Board Initial Setup.
+Each player starts with 32 discs, two of which are on the board at the start of the game. Whoever has black makes the first ply. The goal of each player is to “out-flank” their opponent. To out-flank an opponent, a player places a discs above, below, next to, or diagonal from the opponent’s disc(s) with a disc on the other side of the opponent’s disc(s). When a player out-flanks their opponent a disc will be on either side of the opponent’s disc(s). See Figure 2 for an example of making a ply.
+ Place the disc.
+
+Figure 2: Flipping an opponent’s disc
+!/media/gen/6665-3264/Past SCSU Projects/Othello_figure1.png(Figure 1)!
